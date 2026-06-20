@@ -66,7 +66,7 @@ pip install -r requirements.txt
 The dataset (`Latest_6611_Dataset.csv`) is ~95MB and not included in the repo.
 
 **Option A — Download directly:**
-> [Russell 2000 Dataset — Google Drive](https://drive.google.com/your-link-here)
+> [Russell 2000 Dataset — Google Drive](https://drive.google.com/file/d/1E7fIVX3Oj_NMUylCYLwg5mDEEq2d5wKL/view?usp=drive_link)
 > *(Upload to Google Drive and paste the link here)*
 
 Place the file in the `data/` folder:
