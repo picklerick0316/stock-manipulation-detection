@@ -53,7 +53,7 @@ Model selection rationale: Isolation Forest was chosen over parametric Z-score (
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/picklerick0316/stock-manipulation-detection.git
+git clone https://github.com/kotnala-harshit/stock-manipulation-detection.git
 cd stock-manipulation-detection
 ```
 
